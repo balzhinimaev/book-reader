@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#f9faf7">
+<meta name="description" content="Личная библиотека, скорочтение и озвучивание книг. Чтение без интернета.">
+<link rel="manifest" href="app.webmanifest"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<title>Лист · Библиотека</title>
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="reader.css">
+</head><body>
+<div id="shell"><aside></aside><main id="main"><div class="loading">Открываем библиотеку…</div></main><nav id="mobile"></nav></div>
+<section id="reader" hidden></section>
+<dialog id="modal"></dialog>
+<div id="toast" role="status" aria-live="polite"></div>
+<input hidden id="files" type="file" multiple>
+<input hidden id="restore" type="file">
+<script src="icons.js"></script><script src="classics.js"></script><script src="fflate.js"></script>
+<script src="imports.js"></script><script src="mobi.js"></script><script src="pdf.js"></script><script src="backup.js"></script>
+<script src="app.js"></script><script src="reader.js"></script><script src="start.js"></script>
+</body></html>
